@@ -1,0 +1,50 @@
+
+    * { box-sizing: border-box; font-family: Inter, Arial; }
+
+    body {
+      margin: 0;
+      background: #f7f7fc;
+      color: #111;
+    }
+
+    .hero {
+      padding: 60px;
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .hero img {
+      width: 48%;
+      border-radius: 12px;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin: 0 0 16px;
+    }
+
+    .hero p { color: #555; font-size: 17px; }
+
+    .services {
+      padding: 40px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+
+    .card img {
+      width: 70px;
+      height: 70px;
+      margin-bottom: 12px;
+    }
